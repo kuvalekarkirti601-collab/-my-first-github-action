@@ -1,0 +1,20 @@
+
+name: My First GitHub Action
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome
+        run: echo "Hello from GitHub Actions!"
+
+      - name: Display Student Name
+        run: echo "Student Name is ${{ vars.STUDENT_NAME }}"
+
+      - name: Display Course
+        run: echo "Learning GitHub Actions"
